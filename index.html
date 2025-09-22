@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Garowa — Build, Brand, Launch</title>
+<meta name="theme-color" content="#0B0F14" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script></head>
+<body class="antialiased bg-neutral-950 text-neutral-200 selection:bg-neutral-700 selection:text-white" style="font-family: Inter, ui-sans-serif, system-ui;">
+  <!-- App Shell -->
+  <div id="app" class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-neutral-950/60 border-b border-neutral-800/60">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-2 group" aria-label="Garowa Home">
+            <div class="h-8 w-8 rounded-md bg-neutral-800 border border-neutral-700 flex items-center justify-center text-white tracking-tight">
+              <span class="text-[13px] font-semibold" style="font-family: Inter, ui-sans-serif, system-ui;">G</span>
+            </div>
+            <span class="text-[15px] font-semibold tracking-tight text-white">Garowa</span>
+          </a>
+          <!-- Nav -->
+          <nav class="hidden md:flex items-center gap-1 px-1 py-1 rounded-full border border-neutral-800 bg-neutral-900/60 shadow-sm">
+            <a href="#services" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Services</a>
+            <a href="#work" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Work</a>
+            <a href="#team" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Team</a>
+            <a href="#partners" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Partners</a>
+            <a href="#pricing" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Pricing</a>
+            <a href="#contact" class="px-3 py-1.5 text-sm text-neutral-300 hover:text-white rounded-full hover:bg-neutral-800/70 hover:ring-1 hover:ring-neutral-700 transition-colors">Contact</a>
+          </nav>
+          <!-- Actions -->
+          <div class="flex items-center gap-2">
+            <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-md border border-neutral-600 bg-white text-neutral-900 hover:bg-neutral-100 hover:border-neutral-500 transition-colors">
+              <i data-lucide="sparkles" class="h-4 w-4"></i>
+              <span class="text-sm font-medium">Get a quote</span>
+            </a>
+            <!-- Mobile Menu (dummy anchor links) -->
+            <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-md border border-neutral-700 hover:bg-neutral-800/80 transition-colors" aria-label="Open menu">
+              <i data-lucide="menu" class="h-5 w-5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Drawer -->
+      <div id="mobileMenu" class="md:hidden hidden border-t border-neutral-800 bg-neutral-950/80 backdrop-blur-xl">
+        <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 grid gap-2">
+          <a href="#services" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Services</a>
+          <a href="#work" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Work</a>
+          <a href="#team" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Team</a>
+          <a href="#partners" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Partners</a>
+          <a href="#pricing" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Pricing</a>
+          <a href="#contact" class="px-3 py-2 rounded-md hover:bg-neutral-800/70">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <!-- Parallax BG elements -->
+      <div class="pointer-events-none absolute inset-0">
+        <div data-parallax data-speed="0.2" class="absolute -top-24 -right-32 h-96 w-96 rounded-full bg-indigo-500/10 blur-3xl"></div>
+        <div data-parallax data-speed="0.4" class="absolute -bottom-24 -left-32 h-[28rem] w-[28rem] rounded-full bg-cyan-500/10 blur-3xl"></div>
+        <div data-parallax data-speed="0.15" class="absolute top-1/3 left-1/2 -translate-x-1/2 h-72 w-72 rounded-full bg-fuchsia-500/10 blur-3xl"></div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-12 sm:pt-24 sm:pb-16">
+        <div class="flex flex-col items-center text-center">
+          <div class="mb-6 inline-flex items-center gap-3 rounded-full border border-neutral-800 bg-neutral-900/70 px-3 py-1.5">
+            <span class="inline-flex items-center gap-1.5 text-xs text-neutral-300">
+              <i data-lucide="map-pin" class="h-4 w-4"></i> Paris, UK
+            </span>
+            <span class="h-3 w-px bg-neutral-800"></span>
+            <span class="inline-flex items-center gap-1.5 text-xs text-neutral-300">
+              <i data-lucide="users" class="h-4 w-4"></i> 100+ Clients
+            </span>
+            <span class="h-3 w-px bg-neutral-800"></span>
+            <span class="inline-flex items-center gap-1.5 text-xs text-neutral-300">
+              <i data-lucide="shield-check" class="h-4 w-4"></i> Since 2016
+            </span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white max-w-4xl reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            Build, brand, and launch products that customers love.
+          </h1>
+          <p class="mt-5 max-w-2xl text-base sm:text-lg text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            Garowa is a full-service agency delivering apps, websites, UI/UX, brand marketing, graphics, video, and software—end-to-end, static to dynamic, both sides.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a href="#work" class="inline-flex items-center gap-2 rounded-md bg-white text-neutral-900 px-4 py-2.5 border border-neutral-300 hover:bg-neutral-100 hover:border-neutral-400 transition-colors">
+              <i data-lucide="play" class="h-4 w-4"></i>
+              <span class="text-sm font-medium">See our work</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 text-white px-4 py-2.5 border border-neutral-700 hover:bg-neutral-800 transition-colors">
+              <i data-lucide="mail" class="h-4 w-4"></i>
+              <span class="text-sm">Start a project</span>
+            </a>
+          </div>
+
+          <!-- Metrics -->
+          <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl">
+            <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4 text-left reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+              <div class="text-2xl font-semibold tracking-tight text-white" data-countup="4581">4,581</div>
+              <div class="text-xs text-neutral-400 mt-1">Completed Projects</div>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4 text-left reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+              <div class="text-2xl font-semibold tracking-tight text-white" data-countup="2719">2,719+</div>
+              <div class="text-xs text-neutral-400 mt-1">Ongoing Projects</div>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4 text-left reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-150">
+              <div class="text-2xl font-semibold tracking-tight text-white" data-countup="100">100+</div>
+              <div class="text-xs text-neutral-400 mt-1">Clients</div>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4 text-left reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+              <div class="text-2xl font-semibold tracking-tight text-white">$10–$10k</div>
+              <div class="text-xs text-neutral-400 mt-1">Per Project</div>
+            </div>
+          </div>
+
+          <!-- Hero Image -->
+          <div class="mt-12 w-full max-w-5xl rounded-xl border border-neutral-800 overflow-hidden bg-neutral-900/50 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="aspect-[16/9] relative">
+              <img src="https://images.unsplash.com/photo-1551281044-8d8d0d8d8d8d?auto=format&fit=crop&w=1600&q=80" alt="Dashboard preview" class="absolute inset-0 h-full w-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/10 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <div class="h-8 w-8 rounded-full border border-neutral-700 bg-neutral-900/70 flex items-center justify-center">
+                    <i data-lucide="code-2" class="h-4 w-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-white font-medium">Full-stack builds</p>
+                    <p class="text-xs text-neutral-300">Static & Dynamic · Both Sides</p>
+                  </div>
+                </div>
+                <a href="#services" class="inline-flex items-center gap-2 text-sm text-white/90 hover:text-white">
+                  Explore services <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Services</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">Strategy to ship—designed, developed, and launched by one team.</p>
+          </div>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 text-sm text-neutral-300 hover:text-white">
+            Book a discovery call <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- App Development -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="smartphone" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Static & Dynamic</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">App Development</h3>
+            <p class="mt-2 text-sm text-neutral-300">Native & cross-platform builds with scalable backends to ship fast and grow safely.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> iOS, Android, Web</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> APIs, auth, realtime</li>
+            </ul>
+          </div>
+          <!-- Web Development -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-50">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="globe" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Static & Dynamic</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">Web Development</h3>
+            <p class="mt-2 text-sm text-neutral-300">SEO-first, blazing fast experiences from landing pages to complex platforms.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> SSR/SSG/SPAs</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> CMS & e‑commerce</li>
+            </ul>
+          </div>
+          <!-- UI/UX -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-100">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Research to UI</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">UI/UX Design</h3>
+            <p class="mt-2 text-sm text-neutral-300">User research, flows, wireframes, and pixel-perfect design systems.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Prototyping</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Design systems</li>
+            </ul>
+          </div>
+          <!-- Brand Marketing -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-150">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="megaphone" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Traditional & Digital</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">Brand Marketing</h3>
+            <p class="mt-2 text-sm text-neutral-300">Positioning, messaging, and campaigns that scale across channels.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Social & search</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Offline activations</li>
+            </ul>
+          </div>
+          <!-- Graphic Design -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-200">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="pen-tool" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Brand Creation</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">Graphic Design</h3>
+            <p class="mt-2 text-sm text-neutral-300">From logo to layout—cohesive visuals for every touchpoint.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Logo & poster design</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Brand kits</li>
+            </ul>
+          </div>
+          <!-- Video Editing -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-300">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="clapperboard" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Ads & Social</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">Video Editing</h3>
+            <p class="mt-2 text-sm text-neutral-300">Story, pacing, motion, and sound tailored to your audience.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Advertisement creation</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Motion graphics</li>
+            </ul>
+          </div>
+          <!-- Software Development -->
+          <div class="group rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 hover:border-neutral-600 hover:bg-neutral-900/60 transition-colors reveal opacity-0 translate-y-8 blur-sm delay-500">
+            <div class="flex items-center justify-between">
+              <div class="h-10 w-10 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="server" class="h-5 w-5"></i>
+              </div>
+              <span class="text-xs text-neutral-400">Backend & Infra</span>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold tracking-tight text-white">Software Development</h3>
+            <p class="mt-2 text-sm text-neutral-300">Robust systems with modern tooling, CI/CD, and observability.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Microservices & monoliths</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4"></i> Cloud & on‑prem</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Specialized -->
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="shapes" class="h-5 w-5"></i>
+              </div>
+              <h3 class="text-xl font-semibold tracking-tight text-white">Graphic Design Services</h3>
+            </div>
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4">
+                <p class="text-sm font-medium text-white">Brand Creation</p>
+                <p class="text-xs text-neutral-300 mt-1">Logo design, poster design, and full identity systems.</p>
+              </div>
+              <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4">
+                <p class="text-sm font-medium text-white">Collateral</p>
+                <p class="text-xs text-neutral-300 mt-1">Pitch decks, brochures, social kits, and ads.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="video" class="h-5 w-5"></i>
+              </div>
+              <h3 class="text-xl font-semibold tracking-tight text-white">Video Editing Services</h3>
+            </div>
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4">
+                <p class="text-sm font-medium text-white">Advertisement Creation</p>
+                <p class="text-xs text-neutral-300 mt-1">Concept to cut: ad scripts, edits, color, and sound.</p>
+              </div>
+              <div class="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4">
+                <p class="text-sm font-medium text-white">Content Retainers</p>
+                <p class="text-xs text-neutral-300 mt-1">Monthly editing for social, product, and brand.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pricing & Budgets -->
+    <section id="pricing" class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Budget & Engagement</h2>
+        <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">Transparent options to fit your scope.</p>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Per Project -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold tracking-tight text-white">Per Project</h3>
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="package" class="h-4 w-4"></i>
+              </div>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">$10 – $10,000 depending on scope, complexity, and timeline.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle" class="h-4 w-4"></i> Fixed scope & milestones</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle" class="h-4 w-4"></i> Dedicated PM</li>
+            </ul>
+            <a href="#contact" class="mt-5 inline-flex items-center gap-2 text-sm text-neutral-200 hover:text-white">Request estimate <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+          <!-- Hourly -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold tracking-tight text-white">Hourly</h3>
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="clock-8" class="h-4 w-4"></i>
+              </div>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">$10 – $100 per hour depending on role and seniority.</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle" class="h-4 w-4"></i> Flexible scope</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle" class="h-4 w-4"></i> Scale up/down anytime</li>
+            </ul>
+            <a href="#contact" class="mt-5 inline-flex items-center gap-2 text-sm text-neutral-200 hover:text-white">See availability <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">How we work</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">A reliable, repeatable approach to shipping quality.</p>
+          </div>
+        </div>
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Steps -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">1</div>
+              <p class="text-white font-medium">Discover</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Clarify goals, users, constraints, and success metrics.</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">2</div>
+              <p class="text-white font-medium">Design</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Flows, wireframes, UI, and prototypes for validation.</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">3</div>
+              <p class="text-white font-medium">Develop</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Build features with code quality, testing, and CI.</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">4</div>
+              <p class="text-white font-medium">Integrate</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Connect APIs, analytics, and marketing stacks.</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">5</div>
+              <p class="text-white font-medium">Launch</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Ship with confidence, monitor, and iterate.</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-200 flex items-center justify-center">6</div>
+              <p class="text-white font-medium">Grow</p>
+            </div>
+            <p class="mt-2 text-sm text-neutral-300">Sprints, optimization, and new bets with your data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Case Studies -->
+    <section id="work" class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Selected work</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">A few recent launches across product and brand.</p>
+          </div>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 text-sm text-neutral-300 hover:text-white">Work with us <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Card -->
+          <article class="group rounded-xl overflow-hidden border border-neutral-800 bg-neutral-950/60 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="relative aspect-[4/3]">
+              <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=1600&q=80" alt="Finance analytics app" class="absolute inset-0 h-full w-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="p-4 border-t border-neutral-800">
+              <div class="flex items-center justify-between">
+                <h3 class="text-white font-medium">Fintech Analytics</h3>
+                <div class="text-xs text-neutral-400">Web · App</div>
+              </div>
+              <p class="mt-2 text-sm text-neutral-300">Realtime dashboards with secure auth and role-based access.</p>
+            </div>
+          </article>
+          <article class="group rounded-xl overflow-hidden border border-neutral-800 bg-neutral-950/60 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="relative aspect-[4/3]">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1600&q=80" alt="Developer platform" class="absolute inset-0 h-full w-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="p-4 border-t border-neutral-800">
+              <div class="flex items-center justify-between">
+                <h3 class="text-white font-medium">Dev Platform</h3>
+                <div class="text-xs text-neutral-400">Software</div>
+              </div>
+              <p class="mt-2 text-sm text-neutral-300">CI/CD pipelines, observability, and developer portal.</p>
+            </div>
+          </article>
+          <article class="group rounded-xl overflow-hidden border border-neutral-800 bg-neutral-950/60 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <div class="relative aspect-[4/3]">
+              <img src="https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2?auto=format&fit=crop&w=1600&q=80" alt="Brand visuals" class="absolute inset-0 h-full w-full object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="p-4 border-t border-neutral-800">
+              <div class="flex items-center justify-between">
+                <h3 class="text-white font-medium">Lifestyle Brand</h3>
+                <div class="text-xs text-neutral-400">Brand · Design</div>
+              </div>
+              <p class="mt-2 text-sm text-neutral-300">Identity, packaging, and a commerce experience.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">What clients say</h2>
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover ring-1 ring-neutral-700" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=60" alt="Client avatar">
+              <div>
+                <p class="text-white font-medium">A. Laurent</p>
+                <p class="text-xs text-neutral-400">Growth Lead</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-neutral-300">“They scaled our product from MVP to thousands of users without a hiccup.”</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover ring-1 ring-neutral-700" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=200&q=60" alt="Client avatar">
+              <div>
+                <p class="text-white font-medium">S. Patel</p>
+                <p class="text-xs text-neutral-400">Founder</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-neutral-300">“Design quality is top-notch. The system they built is a joy to use.”</p>
+          </div>
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover ring-1 ring-neutral-700" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60" alt="Client avatar">
+              <div>
+                <p class="text-white font-medium">M. Chen</p>
+                <p class="text-xs text-neutral-400">CMO</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-neutral-300">“Campaigns exceeded targets by 40% in the first quarter.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Leadership</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">A seasoned crew guiding our multidisciplinary teams.</p>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Video Editing Head -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=300&q=60" alt="Kadir Khan" class="h-12 w-12 rounded-full object-cover ring-1 ring-neutral-700">
+              <div>
+                <p class="text-white font-medium">Kadir Khan</p>
+                <p class="text-xs text-neutral-400">Head of Video Editing · Male</p>
+              </div>
+            </div>
+            <ul class="mt-4 text-sm text-neutral-300 space-y-1.5">
+              <li class="flex items-center gap-2"><i data-lucide="award" class="h-4 w-4"></i> 9 years experience</li>
+              <li class="flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> Leading 36 editors</li>
+            </ul>
+          </div>
+          <!-- Graphic Design Head -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1544005314-8dd22a9d58f2?auto=format&fit=crop&w=300&q=60" alt="Rafa Zamir" class="h-12 w-12 rounded-full object-cover ring-1 ring-neutral-700">
+              <div>
+                <p class="text-white font-medium">Rafa Zamir</p>
+                <p class="text-xs text-neutral-400">Head of Graphic Design · Female</p>
+              </div>
+            </div>
+            <ul class="mt-4 text-sm text-neutral-300 space-y-1.5">
+              <li class="flex items-center gap-2"><i data-lucide="award" class="h-4 w-4"></i> 5 years experience</li>
+              <li class="flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> Leading 26 designers</li>
+            </ul>
+          </div>
+          <!-- Software Dev Head -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-150">
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=300&q=60" alt="Jamir Karim" class="h-12 w-12 rounded-full object-cover ring-1 ring-neutral-700">
+              <div>
+                <p class="text-white font-medium">Jamir Karim</p>
+                <p class="text-xs text-neutral-400">Head of Software Development · Male</p>
+              </div>
+            </div>
+            <ul class="mt-4 text-sm text-neutral-300 space-y-1.5">
+              <li class="flex items-center gap-2"><i data-lucide="award" class="h-4 w-4"></i> 7 years experience</li>
+              <li class="flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> Leading 35 developers</li>
+            </ul>
+          </div>
+          <!-- UI/UX Head -->
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-5 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=300&q=60" alt="Jeson Pol" class="h-12 w-12 rounded-full object-cover ring-1 ring-neutral-700">
+              <div>
+                <p class="text-white font-medium">Jeson Pol</p>
+                <p class="text-xs text-neutral-400">Head of UI/UX Design · Male</p>
+              </div>
+            </div>
+            <ul class="mt-4 text-sm text-neutral-300 space-y-1.5">
+              <li class="flex items-center gap-2"><i data-lucide="award" class="h-4 w-4"></i> 6 years experience</li>
+              <li class="flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> Leading 10 designers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners (Pure HTML + CSS infinite loop) -->
+    <section id="partners" class="py-20 border-t border-neutral-900 relative overflow-hidden">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Partners</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">Trusted by category leaders across markets.</p>
+          </div>
+        </div>
+
+        <!-- Continuous Marquee (CSS only) -->
+        <div class="mt-10 rounded-xl border border-neutral-800 bg-neutral-950/60 p-4 overflow-hidden">
+          <!-- Row 1 -->
+          <div class="marquee" style="--duration: 28s; --gap: 2rem;">
+            <div class="marquee__group">
+              <div class="logo-chip">Juktto</div>
+              <div class="logo-chip">Biziday</div>
+              <div class="logo-chip">Medinb</div>
+              <div class="logo-chip">Colip</div>
+              <div class="logo-chip">Erado</div>
+              <div class="logo-chip">Nimble</div>
+              <div class="logo-chip">Trellis</div>
+              <div class="logo-chip">Linea</div>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <div class="logo-chip">Juktto</div>
+              <div class="logo-chip">Biziday</div>
+              <div class="logo-chip">Medinb</div>
+              <div class="logo-chip">Colip</div>
+              <div class="logo-chip">Erado</div>
+              <div class="logo-chip">Nimble</div>
+              <div class="logo-chip">Trellis</div>
+              <div class="logo-chip">Linea</div>
+            </div>
+          </div>
+          <!-- Row 2 (reverse) -->
+          <div class="marquee marquee--reverse mt-4" style="--duration: 32s; --gap: 2rem;">
+            <div class="marquee__group">
+              <div class="logo-chip">North</div>
+              <div class="logo-chip">Horizon</div>
+              <div class="logo-chip">Quanty</div>
+              <div class="logo-chip">Lumio</div>
+              <div class="logo-chip">Vantage</div>
+              <div class="logo-chip">ArcLab</div>
+              <div class="logo-chip">Oxygen</div>
+              <div class="logo-chip">Kairo</div>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <div class="logo-chip">North</div>
+              <div class="logo-chip">Horizon</div>
+              <div class="logo-chip">Quanty</div>
+              <div class="logo-chip">Lumio</div>
+              <div class="logo-chip">Vantage</div>
+              <div class="logo-chip">ArcLab</div>
+              <div class="logo-chip">Oxygen</div>
+              <div class="logo-chip">Kairo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries / Capabilities -->
+    <section class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div class="lg:col-span-1">
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Built for impact</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">We partner with finance, health, lifestyle, and SaaS companies to make things people want.</p>
+          </div>
+          <div class="lg:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm">
+              <i data-lucide="activity" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">Fintech</p>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm delay-50">
+              <i data-lucide="stethoscope" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">Health</p>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm delay-100">
+              <i data-lucide="shopping-bag" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">Commerce</p>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm">
+              <i data-lucide="cloud" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">SaaS</p>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm delay-50">
+              <i data-lucide="gamepad-2" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">Media</p>
+            </div>
+            <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm delay-100">
+              <i data-lucide="leaf" class="h-5 w-5"></i>
+              <p class="mt-2 text-sm text-white font-medium">Lifestyle</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Where we are</h2>
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="flex items-center gap-3">
+              <div class="h-9 w-9 rounded-md bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                <i data-lucide="map" class="h-5 w-5"></i>
+              </div>
+              <p class="text-white font-medium">Paris, UK</p>
+            </div>
+            <p class="mt-3 text-sm text-neutral-300">Remote-friendly with clients across Europe, the US, and Asia.</p>
+            <a href="#contact" class="mt-4 inline-flex items-center gap-2 text-sm text-neutral-200 hover:text-white">Schedule a visit <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+          <div class="lg:col-span-2 rounded-xl overflow-hidden border border-neutral-800 bg-neutral-950/60 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <div class="aspect-[16/9] relative">
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80" alt="Office location" class="absolute inset-0 h-full w-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 to-transparent"></div>
+              <div class="absolute bottom-0 p-4 flex items-center gap-2">
+                <i data-lucide="pin" class="h-4 w-4"></i>
+                <p class="text-sm text-white">Based in Paris, UK · Working globally</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">FAQs</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">Everything you need to know to get started.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Item -->
+          <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+            <button class="faq-toggle w-full flex items-center justify-between text-left">
+              <span class="text-sm font-medium text-white">What’s the typical timeline?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="faq-content mt-2 text-sm text-neutral-300 hidden">
+              Most projects land between 3–12 weeks depending on scope. We can accelerate with a larger team.
+            </div>
+          </div>
+          <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">
+            <button class="faq-toggle w-full flex items-center justify-between text-left">
+              <span class="text-sm font-medium text-white">Do you work with startups and enterprises?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="faq-content mt-2 text-sm text-neutral-300 hidden">
+              Yes. We have playbooks for both—from zero to one, and from legacy to modern.
+            </div>
+          </div>
+          <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-150">
+            <button class="faq-toggle w-full flex items-center justify-between text-left">
+              <span class="text-sm font-medium text-white">What engagement models do you offer?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="faq-content mt-2 text-sm text-neutral-300 hidden">
+              Fixed-price, time & materials, and retainers for ongoing growth and support.
+            </div>
+          </div>
+          <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-200">
+            <button class="faq-toggle w-full flex items-center justify-between text-left">
+              <span class="text-sm font-medium text-white">Can you take over an existing codebase?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="faq-content mt-2 text-sm text-neutral-300 hidden">
+              Absolutely. We audit, stabilize, and improve performance before adding features.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+          <div class="lg:col-span-2">
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">Tell us about your project</h2>
+            <p class="mt-2 text-neutral-300 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-100">We’ll get back within 24 hours with next steps.</p>
+
+            <!-- Badges -->
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-3 flex items-center gap-2 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+                <i data-lucide="shield" class="h-4 w-4"></i>
+                <span class="text-xs text-neutral-300">NDA on request</span>
+              </div>
+              <div class="rounded-lg border border-neutral-800 bg-neutral-950/60 p-3 flex items-center gap-2 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700 delay-50">
+                <i data-lucide="circle-dollar-sign" class="h-4 w-4"></i>
+                <span class="text-xs text-neutral-300">$10–$10k per project</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3">
+            <form class="rounded-xl border border-neutral-800 bg-neutral-950/60 p-6 space-y-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs text-neutral-400">Full name</label>
+                  <input type="text" placeholder="Your name" class="mt-1 w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white placeholder-neutral-500 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500" />
+                </div>
+                <div>
+                  <label class="text-xs text-neutral-400">Email</label>
+                  <input type="email" placeholder="name@company.com" class="mt-1 w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white placeholder-neutral-500 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Custom Dropdown -->
+                <div class="relative">
+                  <label class="text-xs text-neutral-400">Project type</label>
+                  <button type="button" id="typeButton" class="mt-1 w-full inline-flex items-center justify-between rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white px-3 py-2 hover:border-neutral-600 focus:outline-none">
+                    <span id="typeValue">Select</span>
+                    <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                  </button>
+                  <div id="typeMenu" class="absolute z-20 mt-2 w-full rounded-md border border-neutral-700 bg-neutral-900 shadow-xl hidden">
+                    <button type="button" data-value="App Development" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">App Development</button>
+                    <button type="button" data-value="Web Development" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Web Development</button>
+                    <button type="button" data-value="UI/UX Design" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">UI/UX Design</button>
+                    <button type="button" data-value="Brand Marketing" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Brand Marketing</button>
+                    <button type="button" data-value="Graphic Design" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Graphic Design</button>
+                    <button type="button" data-value="Video Editing" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Video Editing</button>
+                    <button type="button" data-value="Software Development" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Software Development</button>
+                    <button type="button" data-value="Other" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Other</button>
+                  </div>
+                </div>
+
+                <!-- Budget -->
+                <div class="relative">
+                  <label class="text-xs text-neutral-400">Budget</label>
+                  <button type="button" id="budgetButton" aria-expanded="false" class="mt-1 w-full inline-flex items-center justify-between rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white px-3 py-2 hover:border-neutral-600 focus:outline-none">
+                    <span id="budgetValue">Select</span>
+                    <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                  </button>
+                  <div id="budgetMenu" class="absolute z-20 mt-2 w-full rounded-md border border-neutral-700 bg-neutral-900 shadow-xl hidden">
+                    <button type="button" data-value="$10 – $100" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">$10 – $100</button>
+                    <button type="button" data-value="$100 – $1k" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">$100 – $1k</button>
+                    <button type="button" data-value="$1k – $5k" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">$1k – $5k</button>
+                    <button type="button" data-value="$5k – $10k+" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">$5k – $10k+</button>
+                    <button type="button" data-value="Not sure yet" class="w-full text-left px-3 py-2 text-sm hover:bg-neutral-800">Not sure yet</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1              sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs text-neutral-400">Company</label>
+                  <input type="text" placeholder="Company or team (optional)" class="mt-1 w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white placeholder-neutral-500 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500" />
+                </div>
+                <div>
+                  <label class="text-xs text-neutral-400">Timeline</label>
+                  <select class="mt-1 w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500">
+                    <option value="" class="bg-neutral-900">Select</option>
+                    <option class="bg-neutral-900">ASAP (0–2 weeks)</option>
+                    <option class="bg-neutral-900">Soon (2–6 weeks)</option>
+                    <option class="bg-neutral-900">Flexible (6+ weeks)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="text-xs text-neutral-400">Project details</label>
+                <textarea rows="5" placeholder="What are you building? Goals, audience, timeline, must‑haves…" class="mt-1 w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white placeholder-neutral-500 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500"></textarea>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs text-neutral-400">Attach brief (optional)</label>
+                  <label class="mt-1 flex items-center justify-between gap-3 w-full rounded-md border border-dashed border-neutral-700 bg-neutral-900 px-3 py-2 text-sm text-neutral-300 hover:border-neutral-600 cursor-pointer">
+                    <input id="fileInput" type="file" class="sr-only" />
+                    <span class="truncate" id="fileName">Upload PDF, DOCX, or ZIP</span>
+                    <span class="inline-flex items-center gap-1 text-neutral-200">
+                      <i data-lucide="paperclip" class="h-4 w-4"></i>
+                      <span class="text-xs">Choose</span>
+                    </span>
+                  </label>
+                </div>
+                <div class="flex items-end">
+                  <div class="w-full flex items-center gap-2">
+                    <input id="consent" type="checkbox" class="h-4 w-4 rounded border-neutral-700 bg-neutral-900 text-neutral-200 focus:ring-neutral-500" />
+                    <label for="consent" class="text-xs text-neutral-300">I agree to the privacy policy.</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2">
+                <p class="text-xs text-neutral-400">We’ll only use your info to reply. No spam.</p>
+                <button id="submitBtn" type="submit" class="inline-flex items-center gap-2 rounded-md bg-white text-neutral-900 px-4 py-2.5 border border-neutral-300 hover:bg-neutral-100 hover:border-neutral-400 transition disabled:opacity-60 disabled:cursor-not-allowed">
+                  <i data-lucide="send" class="h-4 w-4"></i>
+                  <span class="text-sm font-medium">Send request</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-14 border-t border-neutral-900">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-xl border border-neutral-800 bg-gradient-to-br from-neutral-950 via-neutral-950/90 to-neutral-900/70 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 reveal opacity-0 translate-y-8 blur-sm transition-all duration-700">
+          <div>
+            <h3 class="text-xl font-semibold text-white tracking-tight">Ready to build something great?</h3>
+            <p class="text-sm text-neutral-300 mt-1">Book a 15‑minute discovery call and get a tailored plan.</p>
+          </div>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-white text-neutral-900 px-4 py-2.5 border border-neutral-300 hover:bg-neutral-100 hover:border-neutral-400 transition">
+            <i data-lucide="calendar" class="h-4 w-4"></i>
+            <span class="text-sm font-medium">Book a call</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-t border-neutral-900 bg-neutral-950/70">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <a href="#" class="inline-flex items-center gap-2" aria-label="Garowa Home">
+              <div class="h-8 w-8 rounded-md bg-neutral-800 border border-neutral-700 flex items-center justify-center text-white tracking-tight">
+                <span class="text-[13px] font-semibold">G</span>
+              </div>
+              <span class="text-[15px] font-semibold tracking-tight text-white">Garowa</span>
+            </a>
+            <p class="mt-3 text-sm text-neutral-400">Design, engineering, and growth—under one roof.</p>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="mailto:hello@garowa.com" class="inline-flex items-center gap-1 text-sm text-neutral-300 hover:text-white">
+                <i data-lucide="mail" class="h-4 w-4"></i> hello@garowa.com
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-sm font-semibold text-white">Company</p>
+            <ul class="mt-3 grid gap-2 text-sm text-neutral-300">
+              <li><a href="#services" class="hover:text-white">Services</a></li>
+              <li><a href="#work" class="hover:text-white">Work</a></li>
+              <li><a href="#team" class="hover:text-white">Team</a></li>
+              <li><a href="#partners" class="hover:text-white">Partners</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="text-sm font-semibold text-white">Offerings</p>
+            <ul class="mt-3 grid gap-2 text-sm text-neutral-300">
+              <li><a href="#services" class="hover:text-white">App & Web Dev</a></li>
+              <li><a href="#services" class="hover:text-white">UI/UX Design</a></li>
+              <li><a href="#services" class="hover:text-white">Brand & Graphics</a></li>
+              <li><a href="#services" class="hover:text-white">Video Editing</a></li>
+              <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="text-sm font-semibold text-white">Newsletter</p>
+            <p class="mt-3 text-sm text-neutral-300">Monthly notes on product, brand, and growth.</p>
+            <form class="mt-3 flex gap-2">
+              <input type="email" placeholder="you@company.com" class="w-full rounded-md bg-neutral-900 border border-neutral-700 text-sm text-white placeholder-neutral-500 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-neutral-500" />
+              <button type="submit" class="inline-flex items-center gap-2 rounded-md bg-white text-neutral-900 px-3 py-2 border border-neutral-300 hover:bg-neutral-100 hover:border-neutral-400 transition">
+                <i data-lucide="arrow-right" class="h-4 w-4"></i>
+              </button>
+            </form>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="#" aria-label="Twitter" class="text-neutral-400 hover:text-white"><i data-lucide="twitter" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="LinkedIn" class="text-neutral-400 hover:text-white"><i data-lucide="linkedin" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="GitHub" class="text-neutral-400 hover:text-white"><i data-lucide="github" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="YouTube" class="text-neutral-400 hover:text-white"><i data-lucide="youtube" class="h-4 w-4"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-t border-neutral-900 pt-6">
+          <p class="text-xs text-neutral-400">© <span id="year"></span> Garowa. All rights reserved.</p>
+          <div class="flex items-center gap-4 text-xs text-neutral-400">
+            <a href="#" class="hover:text-white">Privacy</a>
+            <span class="h-3 w-px bg-neutral-800"></span>
+            <a href="#" class="hover:text-white">Terms</a>
+            <span class="h-3 w-px bg-neutral-800"></span>
+            <a href="#contact" class="hover:text-white">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Utilities: CSS -->
+  <style>
+    /* Reveal defaults */
+    .reveal {
+      transition-property: opacity, transform, filter;
+      transition-duration: 700ms;
+      will-change: opacity, transform, filter;
+    }
+    /* Partner marquee */
+    .marquee {
+      --gap: 2rem;
+      display: grid;
+      grid-auto-flow: column;
+      align-items: center;
+      gap: var(--gap);
+      overflow: hidden;
+      position: relative;
+    }
+    .marquee__group {
+      display: flex;
+      align-items: center;
+      gap: var(--gap);
+      animation: scroll var(--duration, 30s) linear infinite;
+    }
+    .marquee--reverse .marquee__group {
+      animation-direction: reverse;
+    }
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(calc(-100% - var(--gap))); }
+    }
+    .logo-chip {
+      display: inline-flex;
+      align-items: center;
+      height: 2rem;
+      padding: 0 .75rem;
+      border-radius: .5rem;
+      border: 1px solid rgb(38 38 38 / 1);
+      background: rgb(10 10 10 / .6);
+      color: rgb(212 212 212 / 1);
+      font-size: .75rem;
+      white-space: nowrap;
+    }
+  </style>
+
+  <!-- App Scripts -->
+  <script>
+    // Icons
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+
+    // Mobile menu
+    (function () {
+      const btn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', menu.classList.contains('hidden') ? 'false' : 'true');
+      });
+      document.addEventListener('click', (e) => {
+        if (!menu.contains(e.target) && !btn.contains(e.target)) {
+          menu.classList.add('hidden');
+        }
+      });
+    })();
+
+    // Custom dropdowns (Project type & Budget)
+    (function () {
+      const wire = (buttonId, menuId, valueId) => {
+        const btn = document.getElementById(buttonId);
+        const menu = document.getElementById(menuId);
+        const val = document.getElementById(valueId);
+        if (!btn || !menu || !val) return;
+
+        const toggle = () => {
+          menu.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', menu.classList.contains('hidden') ? 'false' : 'true');
+        };
+
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          toggle();
+        });
+
+        menu.querySelectorAll('button[data-value]').forEach((item) => {
+          item.addEventListener('click', () => {
+            val.textContent = item.getAttribute('data-value');
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          });
+        });
+
+        document.addEventListener('click', (e) => {
+          if (!menu.contains(e.target) && !btn.contains(e.target)) {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      };
+
+      wire('typeButton', 'typeMenu', 'typeValue');
+      wire('budgetButton', 'budgetMenu', 'budgetValue');
+    })();
+
+    // File upload filename display
+    (function () {
+      const input = document.getElementById('fileInput');
+      const name = document.getElementById('fileName');
+      if (!input || !name) return;
+      input.addEventListener('change', () => {
+        name.textContent = input.files && input.files[0] ? input.files[0].name : 'Upload PDF, DOCX, or ZIP';
+      });
+    })();
+
+    // FAQ accordion (with simple height animation)
+    (function () {
+      const toggles = document.querySelectorAll('.faq-toggle');
+      toggles.forEach((toggle) => {
+        const wrap = toggle.parentElement;
+        const content = wrap.querySelector('.faq-content');
+        const icon = toggle.querySelector('[data-lucide="chevron-down"]');
+        toggle.addEventListener('click', () => {
+          if (!content) return;
+          const isOpen = !content.classList.contains('hidden');
+          if (isOpen) {
+            content.style.maxHeight = content.scrollHeight + 'px';
+            requestAnimationFrame(() => {
+              content.style.transition = 'max-height 300ms ease';
+              content.style.maxHeight = '0px';
+            });
+            icon && icon.classList.remove('rotate-180');
+            setTimeout(() => {
+              content.classList.add('hidden');
+              content.style.removeProperty('max-height');
+              content.style.removeProperty('transition');
+            }, 300);
+          } else {
+            content.classList.remove('hidden');
+            content.style.maxHeight = '0px';
+            requestAnimationFrame(() => {
+              content.style.transition = 'max-height 300ms ease';
+              content.style.maxHeight = content.scrollHeight + 'px';
+            });
+            icon && icon.classList.add('rotate-180');
+            setTimeout(() => {
+              content.style.removeProperty('max-height');
+              content.style.removeProperty('transition');
+            }, 300);
+          }
+        });
+      });
+    })();
+
+    // Scroll reveal (enter and leave)
+    (function () {
+      const els = document.querySelectorAll('.reveal');
+      const inView = (el) => {
+        el.classList.remove('opacity-0', 'translate-y-8', 'blur-sm');
+        el.classList.add('opacity-100', 'translate-y-0', 'blur-0');
+      };
+      const outView = (el) => {
+        el.classList.add('opacity-0', 'translate-y-8', 'blur-sm');
+        el.classList.remove('opacity-100', 'translate-y-0', 'blur-0');
+      };
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) inView(entry.target);
+          else outView(entry.target);
+        });
+      }, { threshold: 0.2 });
+      els.forEach((el) => io.observe(el));
+    })();
+
+    // Count up when visible
+    (function () {
+      const items = document.querySelectorAll('[data-countup]');
+      const format = (n) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          if (el.dataset.counted) return;
+          el.dataset.counted = 'true';
+          const target = parseInt(el.getAttribute('data-countup'), 10) || 0;
+          const hasPlus = /\+$/.test(el.textContent.trim());
+          const duration = 1200;
+          const start = performance.now();
+
+          const tick = (now) => {
+            const p = Math.min((now - start) / duration, 1);
+            const val = Math.floor(target * (1 - Math.pow(1 - p, 3)));
+            el.textContent = format(val) + (hasPlus ? '+' : '');
+            if (p < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.5 });
+      items.forEach((i) => io.observe(i));
+    })();
+
+    // Simple parallax
+    (function () {
+      const nodes = document.querySelectorAll('[data-parallax]');
+      if (!nodes.length) return;
+      let ticking = false;
+      const update = () => {
+        nodes.forEach((n) => {
+          const speed = parseFloat(n.getAttribute('data-speed')) || 0.2;
+          const y = window.scrollY * speed;
+          n.style.transform = `translateY(${y}px)`;
+        });
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(update);
+          ticking = true;
+        }
+      }, { passive: true });
+      update();
+    })();
+
+    // Contact form dummy submit
+    (function () {
+      const form = document.querySelector('#contact form');
+      const button = document.getElementById('submitBtn');
+      if (!form || !button) return;
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (button.disabled) return;
+        button.disabled = true;
+        const icon = button.querySelector('i');
+        if (icon) icon.setAttribute('data-lucide', 'loader-2');
+        if (window.lucide) lucide.createIcons();
+        button.classList.add('animate-pulse');
+
+        setTimeout(() => {
+          button.classList.remove('animate-pulse');
+          if (icon) icon.setAttribute('data-lucide', 'check');
+          if (window.lucide) lucide.createIcons();
+          button.querySelector('span').textContent = 'Sent!';
+          setTimeout(() => {
+            form.reset();
+            const fileName = document.getElementById('fileName');
+            if (fileName) fileName.textContent = 'Upload PDF, DOCX, or ZIP';
+            // Reset button
+            if (icon) icon.setAttribute('data-lucide', 'send');
+            if (window.lucide) lucide.createIcons();
+            button.querySelector('span').textContent = 'Send request';
+            button.disabled = false;
+          }, 1200);
+        }, 1300);
+      });
+    })();
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
